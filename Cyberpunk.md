@@ -1,5 +1,6 @@
 <b>Steps:</b><br><br>
 Add version to libraries in winecfg via either protontricks or stl
+[Cyber Engine Steps](https://wiki.redmodding.org/cyber-engine-tweaks/getting-started/installing/linux-proton)
 <br><br>
 <b>Steam Arguments:</b> 
 ```bash
